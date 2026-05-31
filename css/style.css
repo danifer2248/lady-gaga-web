@@ -1,0 +1,102 @@
+/* Style: Lady Gaga Fan Page
+   BEM naming conventions used throughout
+   Palette: Negro #0d0d0d, Blanco #f5f5f5, Rojo oscuro #8b0000, Plateado #c0c0c0
+*/
+
+:root{
+  --bg:#0d0d0d;
+  --text:#f5f5f5;
+  --accent:#8b0000;
+  --silver:#c0c0c0;
+  --max-width:1200px;
+}
+
+/* Reset & base */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Montserrat,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+
+/* Header */
+.header{position:sticky;top:0;z-index:40;background:linear-gradient(180deg, rgba(13,13,13,0.85), rgba(13,13,13,0.6));backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,0.03)}
+.header__inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.header__brand{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;letter-spacing:1px}
+
+.nav__list{list-style:none;margin:0;padding:0;display:flex;gap:18px}
+.nav__link{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:8px;transition:all .25s ease}
+.nav__link:hover{background:rgba(255,255,255,0.03);transform:translateY(-3px);box-shadow:0 6px 18px rgba(0,0,0,0.5)}
+
+/* Hero */
+.hero{position:relative;height:100vh;display:flex;align-items:center}
+.hero__bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:contrast(0.95) saturate(0.85)}
+.hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.55), rgba(13,13,13,0.6))}
+.hero__content{position:relative;z-index:5;text-align:left;padding:80px 20px}
+.hero__title{font-family:'Playfair Display',serif;font-size:4rem;margin:0;color:var(--text);text-shadow:0 6px 30px rgba(0,0,0,0.6)}
+.hero__subtitle{font-size:1.25rem;color:var(--silver);margin:12px 0 24px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;border:2px solid transparent;background:transparent;color:var(--text);cursor:pointer;font-weight:600;transition:transform .12s ease,box-shadow .2s ease}
+.btn--hero{background:linear-gradient(90deg, rgba(139,0,0,0.95), rgba(192,192,192,0.08));box-shadow:0 8px 30px rgba(139,0,0,0.12);backdrop-filter:blur(4px)}
+.btn--hero:active{transform:scale(.98)}
+
+/* Biografía */
+.bio{padding:64px 0}
+.bio__title{font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:18px}
+.bio__row{display:flex;gap:32px;align-items:center}
+.bio__media{flex:0 0 280px}
+.bio__image{width:100%;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03)}
+.bio__content{flex:1;color:var(--silver);line-height:1.6;font-size:1rem}
+
+/* Albums */
+.albums{padding:64px 0}
+.albums__title{font-family:'Playfair Display',serif;font-size:1.8rem;margin-bottom:18px}
+.albums__list{display:flex;gap:20px;flex-wrap:wrap}
+.album-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;overflow:hidden;width:320px;transition:transform .25s ease,box-shadow .25s ease;border:1px solid rgba(255,255,255,0.03)}
+.album-card:hover{transform:translateY(-10px);box-shadow:0 30px 60px rgba(0,0,0,0.6)}
+.album-card__image{width:100%;height:180px;object-fit:cover;display:block}
+.album-card__body{padding:16px}
+.album-card__title{margin:0;font-size:1.1rem}
+.album-card__year{color:var(--accent);font-weight:600;margin-top:6px}
+.album-card__desc{color:var(--silver);margin-top:10px;font-size:0.95rem}
+
+/* Awards */
+.awards{padding:64px 0}
+.awards__list{list-style:none;padding:0;margin:12px 0;color:var(--silver);display:grid;gap:10px}
+.awards__item{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+.awards__item strong{color:var(--text)}
+.awards__note{margin-top:10px;font-size:0.95rem}
+
+/* Award cards */
+.awards__cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+.award-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);transition:transform .22s ease,box-shadow .22s ease}
+.award-card:hover{transform:translateY(-8px);box-shadow:0 26px 50px rgba(0,0,0,0.6)}
+.award-card__icon{font-size:28px;margin-bottom:8px}
+.award-card__title{margin:0;font-size:1.05rem}
+.award-card__desc{color:var(--silver);margin:8px 0}
+.award-card__meta{font-size:0.9rem}
+
+/* Footer */
+.footer{border-top:1px solid rgba(255,255,255,0.03);padding:28px 0;margin-top:40px}
+.footer__inner{display:flex;justify-content:space-between;align-items:center}
+.footer__socials{display:flex;gap:12px}
+.social{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:8px;background:rgba(255,255,255,0.02);transition:all .18s ease}
+.social:hover{background:rgba(255,255,255,0.04);transform:translateY(-3px)}
+
+/* Responsive */
+@media(max-width:900px){
+  .bio__row{flex-direction:column}
+  .bio__media{width:100%}
+  .albums__list{justify-content:center}
+  .hero__title{font-size:3rem}
+}
+
+/* Discography */
+.discography{padding:64px 0}
+.discography__title{font-family:'Playfair Display',serif;font-size:1.8rem;margin-bottom:18px}
+.discography__list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.discography__album{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.discography__name{margin:0;font-size:1.05rem}
+.discography__year{color:var(--accent);font-weight:700;margin-left:8px}
+.discography__info{color:var(--silver);font-size:0.95rem;margin:6px 0}
+.discography__tracks{color:var(--silver);margin:8px 0 0 18px}
+
+/* Utility */
+.text-muted{color:var(--silver)}

@@ -1,0 +1,8 @@
+Agrega las imágenes requeridas en esta carpeta con los siguientes nombres:
+- ladygaga-banner.jpg (banner/hero)
+- ladygaga-profile.jpg (biografía)
+- album1.jpg (The Fame)
+- album2.jpg (Born This Way)
+- album3.jpg (Chromatica)
+
+Puedes usar imágenes propias o descargar material de prensa autorizado.
